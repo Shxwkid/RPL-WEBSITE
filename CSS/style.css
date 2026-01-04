@@ -1,0 +1,119 @@
+body {
+    padding-top: 56px;
+    max-width: 1200px;
+    overflow-x: hidden;
+}
+
+.jumbotron.bg-cover {
+    background-size: cover;
+}
+
+footer {
+    background: #f8f9fa;
+    padding: 20px 0;
+}
+
+.header-text {
+    position: absolute;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    text-align: center;
+    text-shadow: 2px 2px 4px #000000;
+}
+
+.active{
+    background-color: #939185 !important;
+    border-radius: 10px;
+}
+
+.carousel{
+    width: 100%;
+    border-radius: 10px;
+    margin-top: 20px;
+    margin-left: 20px;
+    margin-right: 10px;
+    margin-bottom: 10px;
+}
+
+.logo{
+    width: 35px;
+    padding: 3px;
+    border: 1px solid #000000;
+    border-radius: 10px;
+    background-color: white;
+}
+
+/* Event images */
+.event{
+    border-radius: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+/* Event container */
+.events{ 
+    border: 2px solid ;
+    border-radius: 20px;
+    width: 31.7% !important;
+    transition: 0.6s all ease-in-out;
+}
+
+.events:hover{
+    box-shadow: 0 4px 8px rgb(74, 38, 38);
+}
+
+.audiobooks{
+    margin-top: 22px !important;
+}
+
+form {
+    display: block;
+    margin-top: 0em;
+    unicode-bidi: isolate;
+    border-radius: 15px;
+}
+
+[class*="bs-callout"].callout-border-left {
+    border-left: 5px solid;
+}
+
+.bs-callout-info {
+    display: block;
+    border-color: #1E9FF2 !important;
+    background-color: #b8e1fb;
+    border-radius: 10px;
+    color: #010a10;
+}
+
+.service-card img {
+    height: 200px;
+    object-fit: cover;
+}
+.service-card {
+    margin-bottom: 20px;
+    border: 2px solid;
+    border-radius: 15px;
+    border-style: hidden;
+}
+
+.audiobooks {
+    margin-bottom: 20px;
+}
+
+.card-img-top {
+    height: 300px;
+    object-fit: cover;
+}
+
+.card {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card-body {
+    flex-grow: 1;
+}

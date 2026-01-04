@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Riverdale Public Library</title>
+    <!-- Custom CSS link -->
+    <link rel="stylesheet" href="/CSS/style.css">
+    <!-- Bootstrap styling link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css">
+    <!-- Favicon link -->
+    <link rel="icon" href="/Media/Images/favicon_io/favicon-32x32.png">
+</head>
+<body style="background-color: #EEEDEB;">
+    <!-- Navigation bar -->
+    <nav class="navbar navbar-expand-lg sticky-top" style="background-color: #E6B9A6; top: 0; position: fixed; width: 100%;">
+        <div class="container-fluid" style="color: #939185;">
+            <a class="navbar-brand" href="#"><img src="/Media/Images/favicon_io/favicon.ico" alt="RPL"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/Pages/about.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/Pages/services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/Pages/event.html">Events</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/Pages/contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header section -->
+    <header>
+        <!-- Carousel section -->
+        <div id="carouselExampleCaptions" class="carousel slide carousel-fade" data-bs-ride="carousel">
+            <div class="carousel-inner carousel" style="height: 450px;">
+                <div class="carousel-item active">
+                    <img src="Media/Images/meh.jpg" class="d-block w-100" alt="Event 1">
+                    <div class="header-text">
+                        <h1>Welcome to Riverdale Public Library</h1>
+                        <p>Your gateway to knowledge and community events</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="Media/Images/hindu.jpg" class="d-block w-100" alt="Event 2">
+                    <div class="header-text">
+                        <h1>Welcome to Riverdale Public Library</h1>
+                        <p>Your gateway to knowledge and community events</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="Media/Images/hero.avif" class="d-block w-100" alt="Event 3">
+                    <div class="header-text">
+                        <h1>Welcome to Riverdale Public Library</h1>
+                        <p>Your gateway to knowledge and community events</p>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Upcoming Events Section -->
+    <main>
+        <section class="container my-5" style="width: 100% !important;">
+            <h2 style="text-align: center; margin-bottom: 30px; margin-top: 30px; margin-left: 100px; font-family: 'Irish Grover',cursive;">UPCOMING EVENTS</h2>
+            <div class="row" style="margin-left: 105px !important;">
+                <!-- Event 1 -->
+                <div class="col-md-4 events" style="margin-right: 25px;">
+                    <img src="/Media/Images/book club discussion.png" class="img-fluid event" alt="Event 1">
+                    <h5>Book Club Discussion</h5>
+                    <p>Join us for an enriching evening of literary exploration as we delve into [Book Title] by [Author].</p>
+                    <p>Date: July 15, 2024<br>Time: 6:00 PM - 8:00 PM</p>
+                </div>
+                <!-- Event 2 -->
+                <div class="col-md-3 events" style="margin-right: 25px;">
+                    <img src="/Media/Images/child.jpg" class="img-fluid event" alt="Event 2" style="height: 167px; width: 100%;">
+                    <h5>Children's Storytime</h5>
+                    <p>Embark on a magical journey through the pages of timeless tales at our Children's Storytime.</p>
+                    <p>Date: Every Wednesday<br>Time: 10:00 AM - 11:00 AM</p>
+                </div>
+                <!-- Event 3 -->
+                <div class="col-md-4 events">
+                    <img src="/Media/Images/George-R.R.-Martin.webp" class="img-fluid event" alt="Event 3" style="height: 167px; width: 100%;">
+                    <h5>Author Meet and Greet</h5>
+                    <p>Meet acclaimed author George-R.R.-Martin in person and discover the inspiration behind their latest book.</p>
+                    <p>Date: August 10, 2024<br>Time: 3:00 PM - 5:00 PM</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer section -->
+    <footer class="bg-light text-center text-lg-start mt-5" style="background-color: #2F3645 !important; color: white; width: 109% !important;">
+        <div class="container p-4">
+            <div class="row">
+                <!-- About Section -->
+                <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+                    <h5 class="text-uppercase">About Us</h5>
+                    <p>
+                        Riverdale Public Library is committed to fostering a love for reading and lifelong learning. Discover our extensive collections, digital resources, and community programs.
+                    </p>
+                </div>
+    
+                <!-- Quick Links Section -->
+                <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+                    <h5 class="text-uppercase">Quick Links</h5>
+                    <ul class="list-unstyled mb-0">
+                        <li><a href="index.html" class="text-light" style="color: #E6B9A6 !important;">Home</a></li>
+                        <li><a href="about.html" class="text-light" style="color: #E6B9A6 !important;">About Us</a></li>
+                        <li><a href="services.html" class="text-light" style="color: #E6B9A6 !important;">Services</a></li>
+                        <li><a href="#" class="text-light" style="color: #E6B9A6 !important;">Events</a></li>
+                        <li><a href="#" class="text-light" style="color: #E6B9A6 !important;">Contact</a></li>
+                    </ul>
+                </div>
+    
+                <!-- Contact Information Section -->
+                <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+                    <h5 class="text-uppercase">Contact Us</h5>
+                    <ul class="list-unstyled">
+                        <li><i class="fas fa-map-marker-alt me-2"></i><u>Address</u>: 123 Library Lane,</li>
+                        <li><i class="fas fa-map-marker-alt me-2"></i>Riverdale, Anytown, USA</li>
+                        <br style="margin-top: 2px;">
+                        <li><i class="fas fa-phone-alt me-2"></i><u>Tel</u>: (555) 123-4567</li>
+                        <br>
+                        <li><i class="fas fa-envelope me-2"></i><u>Mail</u>: info@riverdalelibrary.org</li>
+                    </ul>
+                </div>
+    
+                <!-- Newsletter Signup Section -->
+                <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+                    <h5 class="text-uppercase">Newsletter</h5>
+                    <p>Sign up for our newsletter to stay updated on the latest news and events.</p>
+                    <form>
+                        <div class="input-group mb-3">
+                            <input type="email" class="form-control" placeholder="Your email" aria-label="Your email" aria-describedby="basic-addon2">
+                            <button class="btn btn-primary" type="button">Subscribe</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <!-- Social Media and copyright -->
+        <div class="text-center py-3 bg-dark text-white">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-6 text-md-start mb-3 mb-md-0">
+                        <p>&copy; 2024 Riverdale Public Library. All rights reserved.</p>
+                    </div>
+                    <div class="col-md-6 text-md-end">
+                        <a href="https://facebook.com/RiverdaleLibrary" class="text-white me-4" target="_blank"><img src="/Media/Images/Logos/logos--facebook.png" alt="Facebook logo" class="logo"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://twitter.com/RiverdaleLib" class="text-white me-4" target="_blank"><img src="/Media/Images/Logos/devicon--twitter.png" alt="Twitter logo" class="logo"><i class="fab fa-twitter"></i></a>
+                        <a href="https://instagram.com/RiverdaleLibrary" class="text-white me-4" target="_blank"><img src="/Media/Images/Logos/skill-icons--instagram.png" alt="Instagram logo" class="logo"><i class="fab fa-instagram"></i></a>
+                        <a href="https://linkedin.com/company/riverdale-library" class="text-white" target="_blank"><img src="/Media/Images/Logos/skill-icons--linkedin.png" alt="Linkedin logo" class="logo"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

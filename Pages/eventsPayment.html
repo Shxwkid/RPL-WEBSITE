@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Riverdale Public Library</title>
+    <!-- Custom CSS link -->
+    <link rel="stylesheet" href="/CSS/style.css">
+    <!-- Bootstrap styling link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css">
+    <!-- Favicon link -->
+    <link rel="icon" href="/Media/Images/favicon_io/favicon-32x32.png">
+</head>
+<body style="background-color: #EEEDEB;">
+    <!-- Navbar Section -->
+    <nav class="navbar navbar-expand-lg sticky-top" style="background-color: #E6B9A6; top: 0; position: fixed; width: 100%;">
+        <div class="container-fluid" style="color: #939185;">
+            <a class="navbar-brand" href="#"><img src="/Media/Images/favicon_io/favicon.ico" alt="RPL"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="/index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/Pages/about.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/Pages/services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="/Pages/event.html">Events</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/Pages/contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Payment Section -->
+    <section id="payment" class="container my-5">
+        <h2 class="text-center mb-4">Payment</h2>
+        <form onsubmit="return validatePayment()">
+            <div class="mb-3">
+                <label for="cardNumber" class="form-label">Card Number</label>
+                <input type="text" class="form-control" id="cardNumber" maxlength="16" required>
+            </div>
+            <div class="mb-3">
+                <label for="expiryDate" class="form-label">Expiry Date (MM/YY)</label>
+                <input type="text" class="form-control" id="expiryDate" maxlength="5" required>
+            </div>
+            <div class="mb-3">
+                <label for="cvv" class="form-label">CVV</label>
+                <input type="text" class="form-control" id="cvv" maxlength="3" required>
+            </div>
+            <button type="submit" class="btn btn-primary">Submit Payment</button>
+        </form>
+        <div id="ticket" class="alert alert-success mt-4" style="display:none;">
+            <h4 class="alert-heading">Ticket Purchased!</h4>
+            <p>Thank you for your purchase. Your ticket has been successfully bought and marked as sold.</p>
+        </div>
+    </section>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <script>
+        function validatePayment() {
+            const cardNumber = document.getElementById('cardNumber').value;
+            const expiryDate = document.getElementById('expiryDate').value;
+            const cvv = document.getElementById('cvv').value;
+            
+            if (!cardNumber || !expiryDate || !cvv) {
+                alert('Please fill in all payment details.');
+                return false;
+            }
+            
+            if (cardNumber.length !== 16 || isNaN(cardNumber)) {
+                alert('Please enter a valid 16-digit card number.');
+                return false;
+            }
+            
+            if (!/^\d{2}\/\d{2}$/.test(expiryDate)) {
+                alert('Please enter a valid expiry date (MM/YY).');
+                return false;
+            }
+            
+            if (cvv.length !== 3 || isNaN(cvv)) {
+                alert('Please enter a valid 3-digit CVV.');
+                return false;
+            }
+            
+            alert('Payment successful! Thank you, and See you there!');
+            document.getElementById('ticket').style.display = 'block';
+            return false;  // Prevent form submission for demonstration purposes
+        }
+    </script>
+</body>
+</html>
